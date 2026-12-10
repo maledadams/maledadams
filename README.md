@@ -6,13 +6,13 @@ I’m a computer engineering student working mostly with web development, system
 When I’m not coding, I’m usually messing with design, editing videos, or exploring random projects. I listen to a lot of EDM and dive into rabbit holes for fun. <br><br>
 <!--START_SECTION:hackatime-->
 
-**Coding Activity In The Last 30 Days (2026-11-10 to 2026-12-09)**
+**Coding Activity In The Last 30 Days (2026-11-11 to 2026-12-10)**
 
-- Total coding time: 29h 30m 9s
+- Total coding time: 27h 33m 27s
 
 **Languages**
-- TypeScript: 8h 11m (27.77%) [███░░░░░░░]⏳
-- Markdown: 7h 33m (25.64%) [███░░░░░░░]⏳
-- Rust: 6h 56m (23.51%) [██░░░░░░░░]⏳
+- TypeScript: 8h 9m (29.61%) [███░░░░░░░]⏳
+- Rust: 6h 56m (25.17%) [███░░░░░░░]⏳
+- Markdown: 6h 11m (22.44%) [██░░░░░░░░]⏳
 <!--END_SECTION:hackatime-->
 ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
