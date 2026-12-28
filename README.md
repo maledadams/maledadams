@@ -6,7 +6,7 @@ I’m a computer engineering student working mostly with web development, system
 When I’m not coding, I’m usually messing with design, editing videos, or exploring random projects. I listen to a lot of EDM and dive into rabbit holes for fun. <br><br>
 <!--START_SECTION:hackatime-->
 
-**Coding Activity In The Last 30 Days (2026-11-28 to 2026-12-27)**
+**Coding Activity In The Last 30 Days (2026-11-29 to 2026-12-28)**
 
 - Total coding time: 36h 34m 13s
 
